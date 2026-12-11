@@ -183,7 +183,7 @@ if [ -x "$BIN_DIR/qi" ]; then
     RESOLVED=$(command -v qi 2>/dev/null || true)
     if [ -n "$RESOLVED" ] && [ "$RESOLVED" != "$BIN_DIR/qi" ]; then
         echo ""
-        print_error "注意：PATH 里的 'qi' 解析到 $RESOLVED（旧版残留），会遮挡刚安装的 $BIN_DIR/qi"
+        print_error "注意：PATH 里的 'qi' 解析到 ${RESOLVED}（旧版残留），会遮挡刚安装的 $BIN_DIR/qi"
         print_info "  删除残留后即可生效:  rm \"$RESOLVED\""
     fi
     echo ""
